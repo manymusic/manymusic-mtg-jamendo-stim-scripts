@@ -4,16 +4,16 @@ This repository contains the scripts used to create the [ManyMusic-stim](https:/
 
 ## Install
 
-0. Clone this repo:  `git clone https://github.com/manymusic/manymusic-mtg-jamendo-stim-scripts.git`
+1. Clone this repo:  `git clone https://github.com/manymusic/manymusic-mtg-jamendo-stim-scripts.git`
 
-1. Get [mtg-jamendo-dataset](https://github.com/MTG/mtg-jamendo-dataset) as a submodule:  `git submodule init && git submodule update`
+2. Get [mtg-jamendo-dataset](https://github.com/MTG/mtg-jamendo-dataset) as a submodule:  `git submodule init && git submodule update`
 
-2. Create a virtual env:  `python3 -m venv venv`
-3. Activate a virtual env:
+3. Create a virtual env:  `python3 -m venv venv`
+4. Activate a virtual env:
    - Mac/Linux: `source venv/bin/activate`
    - Windows: `source venv/Scripts/activate`
 
-4. Install the Python dependencies:  `pip install -r requirements.txt`
+5. Install the Python dependencies:  `pip install -r requirements.txt`
 
 > [!NOTE]  
 > An additional requirements file `requirements-dev.txt` should be used to run other functionalities apart from the Streamlit annotation app.
