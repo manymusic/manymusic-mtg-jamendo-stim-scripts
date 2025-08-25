@@ -1,6 +1,6 @@
 # manymusic-mtg-jamendo-stim-scripts
 
-This repository contains the scripts used to create the [ManyMusic-stim](https://github.com/manymusic/stim}) dataset.
+This repository contains the scripts used to create the [ManyMusic-stim](https://github.com/manymusic/stim) dataset.
 
 ## Install
 
