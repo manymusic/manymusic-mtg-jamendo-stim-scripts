@@ -39,3 +39,7 @@ This functionality was implemented as a Streamlit app to facilitate the explorat
    - Mac/Linux: `source venv/bin/activate`
    - Windows: `source venv/Scripts/activate`
 2. Run the script: `streamlit run manymusic-annotator.py`
+
+## Additional scripts
+
+The folder `streamlit_aux_apps/` contains auxiliary Streamlit apps that were used during the annotation process for quality control and data exploration.
